@@ -1,0 +1,12 @@
+{
+    "name": "rmmz-game",
+    "main": "index.html",
+    "chromium-args": "--force-color-profile=srgb --disable-devtools",
+    "window": {
+        "title": "試管裡的褐色",
+        "width": 1152,
+        "height": 672,
+        "position": "center",
+        "icon": "icon/icon.png"
+    }
+}
