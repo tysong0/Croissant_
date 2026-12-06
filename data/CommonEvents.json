@@ -1,7 +1,1 @@
-[
-null,
-{"id":1,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},
-{"id":2,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},
-{"id":3,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},
-{"id":4,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0}
-]
+[null,{"id":1,"name":"簽名之後・從巴黎到現代","trigger":0,"switchId":1,"list":[{"code":230,"parameters":[80],"indent":0},{"code":250,"parameters":[{"name":"Book2","volume":45,"pitch":83,"pan":0}],"indent":0},{"code":121,"parameters":[9,9,0],"indent":0},{"code":245,"parameters":[{"name":"City","volume":19,"pitch":100,"pan":0}],"indent":0},{"code":230,"parameters":[58],"indent":0},{"code":221,"parameters":[],"indent":0},{"code":223,"parameters":[[0,0,0,0],1,true],"indent":0},{"code":129,"parameters":[9,0,0],"indent":0},{"code":211,"parameters":[0],"indent":0},{"code":201,"parameters":[0,4,0,0,2,2],"indent":0},{"code":222,"parameters":[],"indent":0},{"code":0,"parameters":[],"indent":0}]},{"id":2,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},{"id":3,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},{"id":4,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0}]

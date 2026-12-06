@@ -13,5 +13,17 @@ var $plugins =
     "status": true,
     "description": "原生標題、選單、語言選項及劇情存讀檔。",
     "parameters": {}
+  },
+  {
+    "name": "ModernPrologue",
+    "status": true,
+    "description": "現代序章與隨身物品。",
+    "parameters": {}
+  },
+  {
+    "name": "CitySequence",
+    "status": true,
+    "description": "雨城分鏡與辦公室手機。",
+    "parameters": {}
   }
 ];

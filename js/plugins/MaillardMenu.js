@@ -123,6 +123,7 @@
     ]);
 
     const isFilmMap = () => Boolean($dataMap?.meta?.MaillardPixel);
+    const usesStoryMenu = () => isFilmMap() || Boolean($dataMap?.meta?.ModernPrologue);
     const languageIndex = () => Math.max(0, languages.indexOf(ConfigManager.maillardLanguage));
     const tr = key => labels[key][languageIndex()];
     const font = () => fonts[languageIndex()];
@@ -255,7 +256,7 @@
 
     const menuCommands = Window_MenuCommand.prototype.makeCommandList;
     Window_MenuCommand.prototype.makeCommandList = function() {
-        if (!isFilmMap()) {
+        if (!usesStoryMenu()) {
             menuCommands.call(this);
             return;
         }
@@ -267,7 +268,7 @@
     };
     const menuRect = Scene_Menu.prototype.commandWindowRect;
     Scene_Menu.prototype.commandWindowRect = function() {
-        if (!isFilmMap()) return menuRect.call(this);
+        if (!usesStoryMenu()) return menuRect.call(this);
         const width = 370;
         const height = this.calcWindowHeight(5, true);
         return new Rectangle((Graphics.boxWidth - width) / 2, (Graphics.boxHeight - height) / 2, width, height);
@@ -275,7 +276,7 @@
     const menuCreate = Scene_Menu.prototype.create;
     Scene_Menu.prototype.create = function() {
         menuCreate.call(this);
-        if (isFilmMap()) {
+        if (usesStoryMenu()) {
             this._statusWindow.hide();
             this._goldWindow.hide();
             this._commandWindow.setHandler("resume", this.popScene.bind(this));
